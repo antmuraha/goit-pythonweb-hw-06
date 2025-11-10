@@ -4,6 +4,8 @@
 
 This repository contains the code for the GOIT homework 06. The project uses PostgreSQL, SQLAlchemy models, Alembic for migrations and a small seeding script to populate initial data.
 
+![Database schema](images/postgres.png)
+
 ## Prerequisites
 
 -   Docker or Podman (to run Postgres in a container)
